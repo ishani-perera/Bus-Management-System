@@ -42,7 +42,7 @@ const VehicleManagement = () => {
             <div className="grid grid-cols-1 xl:grid-cols-3 gap-8">
                 {/* ADD VEHICLE FORM */}
                 <motion.div initial={{ y: 20 }} animate={{ y: 0 }} className="xl:col-span-1 bg-white p-6 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden">
-                    <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-500 to-green-600"></div>
+                    <div className="absolute top-0 left-0 w-full h-2 bg-linear-to-r from-emerald-500 to-green-600"></div>
                     <h3 className="text-xl font-bold mb-6 text-gray-800 flex items-center gap-2"><PlusCircle size={20} className="text-green-600"/> Register New Bus</h3>
                     
                     <form onSubmit={handleSubmit} className="space-y-4">
@@ -94,7 +94,7 @@ const VehicleManagement = () => {
                             </div>
                         </div>
 
-                        <button type="submit" className="w-full mt-4 text-white bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 font-bold rounded-lg text-sm px-5 py-3 text-center shadow-lg transform transition hover:-translate-y-0.5">
+                        <button type="submit" className="w-full mt-4 text-white bg-linear-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 font-bold rounded-lg text-sm px-5 py-3 text-center shadow-lg transform transition hover:-translate-y-0.5">
                             Save Vehicle
                         </button>
                     </form>
@@ -110,7 +110,7 @@ const VehicleManagement = () => {
                         </div>
                     </div>
                     
-                    <div className="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 overflow-y-auto max-h-[600px] custom-scrollbar">
+                    <div className="p-6 grid grid-cols-1 md:grid-cols-2 gap-4 overflow-y-auto max-h-150 custom-scrollbar">
                         <AnimatePresence>
                             {filteredVehicles.map(vehicle => (
                                 <motion.div key={vehicle.id} initial={{ scale: 0.95, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.95, opacity: 0 }} className="border border-gray-200 rounded-xl p-4 hover:shadow-lg transition-shadow bg-white relative group">
