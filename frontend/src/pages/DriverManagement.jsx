@@ -46,7 +46,7 @@ const DriverManagement = () => {
             <div className="grid grid-cols-1 xl:grid-cols-3 gap-8">
                 {/* ADD DRIVER FORM */}
                 <motion.div initial={{ x: -20 }} animate={{ x: 0 }} className="xl:col-span-1 bg-white p-6 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden">
-                    <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-blue-500 to-indigo-600"></div>
+                    <div className="absolute top-0 left-0 w-full h-2 bg-linear-to-r from-blue-500 to-indigo-600"></div>
                     <h3 className="text-xl font-bold mb-6 text-gray-800 flex items-center gap-2"><UserPlus size={20} className="text-blue-600"/> Add New Driver</h3>
                     
                     <form onSubmit={handleSubmit} className="space-y-4">
@@ -88,7 +88,7 @@ const DriverManagement = () => {
                                 <option value="Standby">Standby (No Route)</option>
                             </select>
                         </div>
-                        <button type="submit" className="w-full text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 font-medium rounded-lg text-sm px-5 py-3 text-center shadow-lg transform transition hover:-translate-y-0.5">
+                        <button type="submit" className="w-full text-white bg-linear-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 font-medium rounded-lg text-sm px-5 py-3 text-center shadow-lg transform transition hover:-translate-y-0.5">
                             Register Driver
                         </button>
                     </form>
@@ -96,7 +96,7 @@ const DriverManagement = () => {
 
                 {/* DRIVER PROFILES TABLE */}
                 <motion.div initial={{ x: 20 }} animate={{ x: 0 }} className="xl:col-span-2 bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden flex flex-col">
-                    <div className="p-6 bg-white border-b flex justify-between items-center bg-gray-50/50">
+                    <div className="p-6 bg-white border-b flex justify-between items-center">
                         <h3 className="text-xl font-bold text-gray-800">Active Personnel</h3>
                         <div className="relative">
                             <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" size={18} />
@@ -104,7 +104,7 @@ const DriverManagement = () => {
                         </div>
                     </div>
                     
-                    <div className="overflow-x-auto p-2 flex-grow">
+                    <div className="overflow-x-auto p-2 grow">
                         <table className="w-full text-left border-collapse">
                             <thead>
                                 <tr className="text-xs font-semibold tracking-wide text-gray-500 uppercase border-b border-gray-200">
